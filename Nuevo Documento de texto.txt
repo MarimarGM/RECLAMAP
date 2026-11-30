@@ -1,0 +1,34 @@
+El usuario solicitó otro cambio dentro del mismo evolutivo.
+Se necesita que la firma de la carta ahora se controle por XML, se utilizará la etiqueta <DOC_FIRMADO> la cual ya estaba en los xmls pero no se utilizaba.
+
+El usuario sugirió unos casos de prueba donde no deben traer la firma:
+ 
+
+Lista de Modelos RTF que deben ir sin firma:
+
+Modelo 2
+Modelo 3
+Modelo 4 Procedimiento A
+Modelo 4 Procedimiento B
+Modelo 5
+Modelo 6 Procedimiento A
+Modelo 6 Procedimiento B
+Modelo 10
+Modelo 13
+Modelo 14
+Modelo A1
+Modelo A2
+Modelo B
+Modelo C1
+Modelo C2
+Modelo D
+Modelo E1
+Modelo E2
+Modelo F1
+Modelo F2
+Modelo F3
+Modelo F4
+Modelo G1
+Modelo G2
+Modelo OMIC Q
+Modelo OMIC R
